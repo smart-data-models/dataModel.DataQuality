@@ -7,7 +7,7 @@ Version: 0.0.5
 This entity describes the data quality properties of a measurement, such as temperature.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.DataQuality/DataQualityAssessment/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.DataQuality/DataQualityAssessment/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.DataQuality/blob/master/DataQualityAssessment/doc/spec.md)
 
